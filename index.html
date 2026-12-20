@@ -1,18 +1,124 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/GIG_Roster/gig_logo.png" />
-    <link rel="apple-touch-icon" href="/GIG_Roster/gig_logo.png" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
-    />
-    <title>GIG Roster</title>
-    <script type="module" crossorigin src="/GIG_Roster/assets/index-CdVIdkLA.js"></script>
-    <link rel="stylesheet" crossorigin href="/GIG_Roster/assets/index-CR86JP1i.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GIG Roster | 이전 안내</title>
+  <!-- Noto Sans KR (embedded subset)
+Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+  -->
+  <style>
+    @font-face { font-family: GIG Hangul; src: url(data:font/woff;base64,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) format("woff"); font-weight: 100 900; font-display: block; unicode-range: U+AC00-D7A3; }
+    :root { color-scheme: light; font-family: "GIG Hangul", system-ui, sans-serif; color: #17282c; background: #f2f7f6; }
+    body { min-height: 100vh; min-height: 100svh; margin: 0; display: grid; align-items: center; justify-items: center; }
+    main { box-sizing: border-box; width: min(calc(100% - 2rem), 34rem); padding: clamp(1.5rem, 6vw, 2.75rem); background: #fff; border: 1px solid #cddedb; border-radius: 1rem; }
+    p { word-break: keep-all; line-height: 1.55; margin: 0 0 1.5rem; }
+    .label { color: #285950; font-size: .9rem; font-weight: 700; margin: 0 0 .75rem; }
+    h1 { font-size: clamp(1.45rem, 5vw, 2rem); line-height: 1.25; margin: 0 0 .75rem; word-break: keep-all; }
+    a { display: inline-flex; min-height: 2.75rem; align-items: center; padding: 0 1rem; color: #fff; background: #14564b; border-radius: .55rem; font-weight: 700; text-decoration: none; }
+    a:hover { background: #0d453c; text-decoration: underline; }
+    a:focus-visible { outline: .2rem solid #173834; outline-offset: .25rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="label">GIG Roster</p>
+    <h1>찬양팀 로스터가 이전했어요.</h1>
+    <p>이전 앱은 더 이상 사용하지 않아요. 새 앱에서 로스터를 확인해 주세요.</p>
+    <a href="https://gig.whylo.co.nz/">새 GIG 로스터 열기</a>
+  </main>
+</body>
 </html>
